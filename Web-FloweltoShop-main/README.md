@@ -1,4 +1,4 @@
-# Web-FloweltoShop
+# Web-Fuler Dokan
 
 **Fuler Dokan** is a website to find information about Fuler Dokan's products and order it. There are three types of user's role in this website: Manager (Admin), Customer, and Guest (non-logged-in user). The manager can manage the products sold on the website, the customer can look at the information and purchase the products, while the guest can only look at the information of the products.
 
